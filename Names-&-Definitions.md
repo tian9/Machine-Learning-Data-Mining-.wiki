@@ -1,6 +1,8 @@
 # Clustering
-
+most from
     http://scikit-learn.org/stable/modules/clustering.html#overview-of-clustering-methods
+
+![](https://photos.google.com/photo/AF1QipNEqdIBRV9KlwP-P4c07VmVcDYal6l6V6Ic9b8u)
 
 ### K-means
 The KMeans algorithm clusters data by trying to separate samples in n groups of equal variance, minimizing a criterion known as the inertia or within-cluster sum-of-squares. This algorithm requires the number of clusters to be specified. It scales well to large number of samples.
